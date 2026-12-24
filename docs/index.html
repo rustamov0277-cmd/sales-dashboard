@@ -105,9 +105,9 @@ font-variant-numeric:tabular-nums}
 </style>
 </head><body>
 <h1>Барча буюртмалар</h1>
-<div class="sub">Янгиланди: 24.12.2026 18:00 (ҳар 2 дақиқада — филтрларингиз сақланади) ·
+<div class="sub">Янгиланди: 24.12.2026 18:10 (ҳар 2 дақиқада — филтрларингиз сақланади) ·
 Кўрсатилмоқда: <b id="shown">0</b> та</div>
-<div class="stats"><div class="stat"><div class="n" id="c-total">13277</div><div class="l">Жами</div></div><div class="stat"><div class="n" id="c-confirm_new">46</div><div class="l">🕔 Тасдиқлаш</div></div><div class="stat"><div class="n" id="c-confirmed">11206</div><div class="l">✅ Тасдиқланди</div></div><div class="stat"><div class="n" id="c-no_answer">12</div><div class="l">🟡 Кутармади (нд)</div></div><div class="stat"><div class="n" id="c-rejected">1908</div><div class="l">❌ Тасдиқланмади</div></div><div class="stat"><div class="n" id="c-unconfirmed_shipped">105</div><div class="l">🟣 Тасдиқланмай чиқди</div></div></div>
+<div class="stats"><div class="stat"><div class="n" id="c-total">13277</div><div class="l">Жами</div></div><div class="stat"><div class="n" id="c-confirm_new">45</div><div class="l">🕔 Тасдиқлаш</div></div><div class="stat"><div class="n" id="c-confirmed">11207</div><div class="l">✅ Тасдиқланди</div></div><div class="stat"><div class="n" id="c-no_answer">8</div><div class="l">🟡 Кутармади (нд)</div></div><div class="stat"><div class="n" id="c-rejected">1912</div><div class="l">❌ Тасдиқланмади</div></div><div class="stat"><div class="n" id="c-unconfirmed_shipped">105</div><div class="l">🟣 Тасдиқланмай чиқди</div></div></div>
 <div class="controls">
 <input type="text" id="q" placeholder="Қидирув (исм, телефон, маҳсулот, ID...)">
 <button class="btn btn-primary" onclick="filterToday()">📅 Бугун</button>
@@ -124,7 +124,7 @@ font-variant-numeric:tabular-nums}
 <th>Оператор</th><th>Продукт</th><th>Сумма</th><th>Регион</th><th>Адрес</th>
 <th>Статус</th><th>Источник</th>
 </tr></thead><tbody>
-<tr data-status="confirm_new" data-date="2026-12-24" data-phones="+998883020093 +998883018800" data-rop="Sevinch" data-summa="1 000 000">
+<tr data-status="confirmed" data-date="2026-12-24" data-phones="+998883020093 +998883018800" data-rop="Sevinch" data-summa="1 000 000">
 <td data-l="РОП" class="nowrap"><b>Sevinch</b></td>
 <td data-l="№" class="nowrap">021</td>
 <td data-l="Сана" class="nowrap">2026-12-24<div class="muted">17:55</div></td>
@@ -136,7 +136,7 @@ font-variant-numeric:tabular-nums}
 <td data-l="Сумма" class="nowrap">1 000 000</td>
 <td data-l="Регион">Бухоро</td>
 <td data-l="Адрес"><span class="addr" onclick="toggleAddr(this)" title="Buxoro shaxri Baxovuddin Naqshbandiy 354-uy">Buxoro shaxri Baxovuddin Naqshbandiy 354-uy</span></td>
-<td data-l="Статус"><span class="badge s-confirm_new">🕔 Тасдиқлаш</span></td>
+<td data-l="Статус"><span class="badge s-confirmed">✅ Тасдиқланди</span></td>
 <td data-l="Источник">Входящий</td>
 </tr><tr data-status="confirmed" data-date="2026-12-24" data-phones="+998942977501" data-rop="Azizbek" data-summa="1 600 000">
 <td data-l="РОП" class="nowrap"><b>Azizbek</b></td>
@@ -194,7 +194,7 @@ font-variant-numeric:tabular-nums}
 <td data-l="Адрес"><span class="addr" onclick="toggleAddr(this)" title="Sharof Rashidov tumani taraqqiyot mahallasi doʻstlik 7 kuchasi">Sharof Rashidov tumani taraqqiyot mahallasi doʻstlik 7 kuchasi</span></td>
 <td data-l="Статус"><span class="badge s-confirmed">✅ Тасдиқланди</span></td>
 <td data-l="Источник">Ген лид</td>
-</tr><tr data-status="no_answer" data-date="2026-12-24" data-phones="+998909905434" data-rop="Lola" data-summa="600 000">
+</tr><tr data-status="rejected" data-date="2026-12-24" data-phones="+998909905434" data-rop="Lola" data-summa="600 000">
 <td data-l="РОП" class="nowrap"><b>Lola</b></td>
 <td data-l="№" class="nowrap">018</td>
 <td data-l="Сана" class="nowrap">2026-12-24<div class="muted">17:35</div></td>
@@ -206,7 +206,7 @@ font-variant-numeric:tabular-nums}
 <td data-l="Сумма" class="nowrap">600 000</td>
 <td data-l="Регион">Тошкент ш.</td>
 <td data-l="Адрес"><span class="addr" onclick="toggleAddr(this)" title="Uchtepa tumani 30-12-1">Uchtepa tumani 30-12-1</span></td>
-<td data-l="Статус"><span class="badge s-no_answer">🟡 Кутармади (нд)</span></td>
+<td data-l="Статус"><span class="badge s-rejected">❌ Тасдиқланмади</span></td>
 <td data-l="Источник">Ген лид</td>
 </tr><tr data-status="confirmed" data-date="2026-12-24" data-phones="+998907400441 +998907404247" data-rop="Baza" data-summa="3 000 000">
 <td data-l="РОП" class="nowrap"><b>Baza</b></td>
@@ -712,7 +712,7 @@ font-variant-numeric:tabular-nums}
 <td data-l="Адрес"><span class="addr" onclick="toggleAddr(this)" title="Zomin tumani Gallakor mfy baymoqli qishlogi olmazor kochasi 24 uy     +998773737709">Zomin tumani Gallakor mfy baymoqli qishlogi olmazor kochasi 24 uy     +998773737709</span></td>
 <td data-l="Статус"><span class="badge s-confirmed">✅ Тасдиқланди</span></td>
 <td data-l="Источник">Входящий collagen</td>
-</tr><tr data-status="no_answer" data-date="2026-12-24" data-phones="+998700488595 +998959793299" data-rop="Sevinch" data-summa="1 700 000">
+</tr><tr data-status="rejected" data-date="2026-12-24" data-phones="+998700488595 +998959793299" data-rop="Sevinch" data-summa="1 700 000">
 <td data-l="РОП" class="nowrap"><b>Sevinch</b></td>
 <td data-l="№" class="nowrap">015</td>
 <td data-l="Сана" class="nowrap">2026-12-24<div class="muted">14:18</div></td>
@@ -724,7 +724,7 @@ font-variant-numeric:tabular-nums}
 <td data-l="Сумма" class="nowrap">1 700 000</td>
 <td data-l="Регион">Тошкент ш.</td>
 <td data-l="Адрес"><span class="addr" onclick="toggleAddr(this)" title="Mirzo Ulug&#x27;bek Uchg&#x27;oz sentr greenlife magaziniga.">Mirzo Ulug&#x27;bek Uchg&#x27;oz sentr greenlife magaziniga.</span></td>
-<td data-l="Статус"><span class="badge s-no_answer">🟡 Кутармади (нд)</span></td>
+<td data-l="Статус"><span class="badge s-rejected">❌ Тасдиқланмади</span></td>
 <td data-l="Источник">Ген лид</td>
 </tr><tr data-status="confirmed" data-date="2026-12-24" data-phones="+998949787674 +998902599297" data-rop="Sevinch" data-summa="1 000 000">
 <td data-l="РОП" class="nowrap"><b>Sevinch</b></td>
@@ -894,7 +894,7 @@ font-variant-numeric:tabular-nums}
 <td data-l="Адрес"><span class="addr" onclick="toggleAddr(this)" title="Uchqo&#x27;rg&#x27;on tumani 46- maktab atrofiga +998946770610">Uchqo&#x27;rg&#x27;on tumani 46- maktab atrofiga +998946770610</span></td>
 <td data-l="Статус"><span class="badge s-confirmed">✅ Тасдиқланди</span></td>
 <td data-l="Источник">Ген лид</td>
-</tr><tr data-status="no_answer" data-date="2026-12-24" data-phones="+998778475350" data-rop="Sevinch" data-summa="1 900 000">
+</tr><tr data-status="rejected" data-date="2026-12-24" data-phones="+998778475350" data-rop="Sevinch" data-summa="1 900 000">
 <td data-l="РОП" class="nowrap"><b>Sevinch</b></td>
 <td data-l="№" class="nowrap">011</td>
 <td data-l="Сана" class="nowrap">2026-12-24<div class="muted">12:09</div></td>
@@ -906,7 +906,7 @@ font-variant-numeric:tabular-nums}
 <td data-l="Сумма" class="nowrap">1 900 000</td>
 <td data-l="Регион">Сурхондарё</td>
 <td data-l="Адрес"><span class="addr" onclick="toggleAddr(this)" title="Denov  tumani Nurli manzil 28 xonadon   +998886610902">Denov  tumani Nurli manzil 28 xonadon   +998886610902</span></td>
-<td data-l="Статус"><span class="badge s-no_answer">🟡 Кутармади (нд)</span></td>
+<td data-l="Статус"><span class="badge s-rejected">❌ Тасдиқланмади</span></td>
 <td data-l="Источник">Ген лид</td>
 </tr><tr data-status="rejected" data-date="2026-12-24" data-phones="+998500042145 +998910212145" data-rop="Gulzora" data-summa="1 600 000">
 <td data-l="РОП" class="nowrap"><b>Gulzora</b></td>
@@ -1160,7 +1160,7 @@ font-variant-numeric:tabular-nums}
 <td data-l="Адрес"><span class="addr" onclick="toggleAddr(this)" title="xujaobod tumani 1 bbulim saxvoz . ipakchi mfy ahillik 187 uy .  931988881 feruz opa">xujaobod tumani 1 bbulim saxvoz . ipakchi mfy ahillik 187 uy .  931988881 feruz opa</span></td>
 <td data-l="Статус"><span class="badge s-confirmed">✅ Тасдиқланди</span></td>
 <td data-l="Источник">Входящий</td>
-</tr><tr data-status="no_answer" data-date="2026-12-24" data-phones="+998998976919" data-rop="Lola" data-summa="1 000 000">
+</tr><tr data-status="rejected" data-date="2026-12-24" data-phones="+998998976919" data-rop="Lola" data-summa="1 000 000">
 <td data-l="РОП" class="nowrap"><b>Lola</b></td>
 <td data-l="№" class="nowrap">005</td>
 <td data-l="Сана" class="nowrap">2026-12-24<div class="muted">11:11</div></td>
@@ -1172,7 +1172,7 @@ font-variant-numeric:tabular-nums}
 <td data-l="Сумма" class="nowrap">1 000 000</td>
 <td data-l="Регион">Самарқанд</td>
 <td data-l="Адрес"><span class="addr" onclick="toggleAddr(this)" title="паст даргом тумани  арентр  карши юли жума пост">паст даргом тумани  арентр  карши юли жума пост</span></td>
-<td data-l="Статус"><span class="badge s-no_answer">🟡 Кутармади (нд)</span></td>
+<td data-l="Статус"><span class="badge s-rejected">❌ Тасдиқланмади</span></td>
 <td data-l="Источник">Ген лид</td>
 </tr><tr data-status="confirmed" data-date="2026-12-24" data-phones="+998999990579 +998909980579" data-rop="Baza" data-summa="1 500 000">
 <td data-l="РОП" class="nowrap"><b>Baza</b></td>
